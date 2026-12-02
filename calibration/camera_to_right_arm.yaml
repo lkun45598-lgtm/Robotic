@@ -1,0 +1,40 @@
+source_frame: screen_left_optical
+target_frame: right_arm_end_effector
+arm: right
+camera_to_arm_target:
+- - -0.5480820961784652
+  - -0.3939661636454909
+  - 0.7378324184739199
+  - -0.014520282713400334
+- - -0.1069144336205105
+  - -0.8418926089383842
+  - -0.5289481438652817
+  - 0.2000410256510301
+- - 0.829563330754334
+  - -0.36879194258738274
+  - 0.4193055966123037
+  - 0.020916462051902562
+- - 0.0
+  - 0.0
+  - 0.0
+  - 1.0
+statistics:
+  x_mae_m: 0.0037412905793713595
+  y_mae_m: 0.0038484141677546943
+  z_mae_m: 0.00493726149194799
+  euclidean_rmse_m: 0.008618101866064107
+  euclidean_median_m: 0.007280037898376218
+  euclidean_p95_m: 0.014857631394835112
+  euclidean_max_m: 0.015162463432701131
+  train_count: 16
+  verify_count: 0
+  inlier_count: 13
+  inlier_ratio: 0.8125
+config:
+  inlier_threshold_m: 0.01
+  min_inliers: 12
+  min_inlier_ratio: 0.75
+  seed: 0
+  j11_deg: -32.0
+  j12_deg: 0.0
+generated_utc: '2026-08-24T18:24:47.151348+00:00'

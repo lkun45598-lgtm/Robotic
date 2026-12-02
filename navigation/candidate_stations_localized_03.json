@@ -1,0 +1,28 @@
+{
+  "frame": "map",
+  "points": {
+    "S": {
+      "pose": [
+        -0.7255043900154238,
+        -0.2495806881154981,
+        0.47014722273486315
+      ]
+    },
+    "A": {
+      "pose": [
+        2.3666483,
+        -0.8108225,
+        0.5614077
+      ]
+    },
+    "B": {
+      "pose": [
+        1.4711629280224487,
+        0.3682177169563271,
+        0.5696521323478461
+      ],
+      "source": "Operator requested closer at LEFT LONG EDGE CENTER; assistant chose additional 0.15 m advance; 2026-12-02 15:30 operator: dock 0.05 m further forward"
+    }
+  },
+  "B_status": "unanchored; not part of this leg review"
+}

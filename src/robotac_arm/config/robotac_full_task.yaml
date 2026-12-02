@@ -1,0 +1,43 @@
+# ROBOTAC导航—夹取—放置全自动任务配置。
+# collecting状态只允许离线plan；补齐机器人端模型和标定路径后再改为ready。
+schema_version: 2
+status: ready
+
+dual_config: dual_pen_pick.yaml
+relocation_config: pen_relocation.yaml
+records_directory: /home/elephant/robotac_records/task_full
+
+navigation:
+  points_config: ../../robotac_bringup/config/points_competition_20260827_v1.yaml
+  pickup_point: pickup
+  place_point: place
+  two_stage: true
+
+scanner:
+  script: ../../robotac_camera/scripts/pen_yolo.py
+  model: /home/elephant/robotac_ws/src/robotac_camera/models/pen_yolo26_best.pt
+  calibration: /home/elephant/robotac_records/task10/stereo/calibration_active.yaml
+  config: ../../robotac_camera/config/pen_multiview.yaml
+  records_directory: /home/elephant/robotac_records/task_full/scans
+  confidence: 0.35
+  iou: 0.45
+  imgsz: 640
+  device: "0"
+  stable_frames: 3
+  view_timeout_s: 30.0
+
+start_angles_deg:
+  left: [-90.51, 46.01, -42.42, 4.35, 187.85, -6.79]
+  right: [92.82, 42.15, -35.17, -4.99, 183.87, 83.11]
+
+place_angles_deg:
+  left: [-1.31648, 26.02319, -81.67757, 96.58841, 95.50866, 33.60954]
+  right: [5.72650, 47.16365, -50.67286, -104.46025, 94.37369, 32.55318]
+
+safe_angles_deg:
+  left: [2.43, 21.93, -58.09, 105.45, 187.85, -11.34]
+  right: [7.18, 12.58, -65.90, -7.63, 168.04, 5.92]
+
+relocation:
+  left_to_right: true
+  right_to_left: false

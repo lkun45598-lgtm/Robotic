@@ -1,0 +1,60 @@
+schema_version: 1
+status: ready
+common_frame: screen_left_center_optical
+table_plane_axes: [x, z]
+table_polygon_common_m:
+  - [-0.161, 0.391]
+  - [-0.183, 0.415]
+  - [-0.187, 0.551]
+  - [0.227, 0.582]
+  - [0.225, 0.412]
+overlap_polygon_common_m:
+  - [-0.002, 0.4007]
+  - [-0.002, 0.5638]
+  - [0.038, 0.5668]
+  - [0.038, 0.4028]
+arms:
+  left:
+    device: /dev/left_arm
+    grid: /home/elephant/robotac_ws/src/robotac_arm/config/dynamic_pen_grid_left_full_overlap.yaml
+    handeye: /home/elephant/robotac_records/task15/handeye_v4/left/camera_to_left_arm.yaml
+    target_offset_common_xz_m: [0.0, 0.0]
+    pen_axis_reference_deg: 6.35093
+    release_depth_fraction: 0.75
+  right:
+    device: /dev/right_arm
+    grid: /home/elephant/robotac_ws/src/robotac_arm/config/dynamic_pen_grid_right_full_overlap.yaml
+    handeye: /home/elephant/robotac_records/task15/handeye_right_v2/right/camera_to_right_arm.yaml
+    target_offset_common_xz_m: [-0.030, 0.0]
+    pen_axis_reference_deg: 2.41105
+    release_depth_fraction: 0.875
+routing:
+  min_parallel_target_separation_m: 0.12
+  min_barycentric_margin: 0.0
+  tie_break_arm: left
+  same_side_policy: relocation_required
+motion:
+  max_joint_step_deg: 30.0
+  joint_arrival_tolerance_deg: 1.5
+  stage_timeout_s: 45.0
+  speed: 1
+  stage_speeds:
+    start: 5
+    transit: 8
+    approach: 2
+    lift: 3
+    place: 2
+    retreat: 5
+  max_abs_j6_correction_deg: 180.0
+  j6_limit_margin_deg: 5.0
+  start_tolerance_deg: 2.0
+gripper:
+  mode: 0
+  open_value: 100
+  close_value: 1
+  speed: 10
+  hold_s: 3.0
+  max_parallel_start_skew_s: 0.2
+records:
+  directory: /home/elephant/robotac_records/task21/dual_pen_pick
+  scan_max_age_s: 1800.0

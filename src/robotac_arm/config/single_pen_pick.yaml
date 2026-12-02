@@ -1,0 +1,37 @@
+schema_version: 2
+arm: left
+device: /dev/left_arm
+reference_rpy_deg: [-133.5, 1.12, -89.4]
+workspace_bounds_m:
+  x: [0.14, 0.40]
+  y: [-0.03, 0.14]
+  z: [0.04, 0.25]
+hover_height_m: 0.05
+lift_height_m: 0.05
+snapshot_max_age_s: 300.0
+tcp_correction:
+  status: pending_hover_measurement
+  offset_mm: [0.0, 0.0, 0.0]
+joint_solver:
+  method: verified_nearest_sample
+  orientation_tolerance_deg: 5.0
+vertical_taught_waypoints:
+  status: verified
+  table_normal_axis: y
+  lift_direction: negative
+  grasp:
+    angles_deg: [-2.28, 39.49, -92.96, 97.79, 88.51, -13.41]
+    coords_mm_deg: [359.7, 37.3, 81.2, -82.28, 28.96, -2.71]
+  lift:
+    angles_deg: [-10.07, 39.47, -93.37, 97.70, 88.51, -13.42]
+    coords_mm_deg: [360.4, -11.6, 79.7, -82.36, 29.35, -10.48]
+motion:
+  speed: 3
+  timeout_s: 20.0
+  joint_arrival_tolerance_deg: 1.0
+  sample_cartesian_tolerance_mm: 8.0
+gripper:
+  mode: 0
+  open_value: 100
+  close_value: 1
+  speed: 10
